@@ -694,4 +694,4 @@ typedef struct
 
 ### 通信触发控制器执行动作
 
-![](https://github.com/guess-name/20PRO-/blob/master/1.png)
+![](https://github.com/guess-name/20PRO-/blob/master/2.png)
