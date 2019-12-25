@@ -679,11 +679,11 @@ typedef struct
 
 | 地址   | 名称          | 数据类型              | 解释                                   | 读写 |
 | ------ | ------------- | --------------------- | -------------------------------------- | ---- |
-| 0x0000 | NewestFlag    | [uint8_t](#uint8_t)   | 数据更新标志位                         | R    |
-| 0x0001 | IoGearEn      | [uint8_t](#uint8_t)   | IO控制挡位使能                         | WR   |
-| 0x0002 | ComGearConfig | [uint8_t](#uint8_t)   | 通信设置挡位                           | WR   |
-| 0x0008 | GrabNum       | [uint32_t](#uint32_t) | 抓取次数（包含正压抓取和负压抓取次数） | R    |
-| 0x000C | GrabNumSum    | [uint32_t](#uint32_t) | 总工作次数                             | R    |
+| 0x2000 | NewestFlag    | [uint8_t](#uint8_t)   | 数据更新标志位                         | R    |
+| 0x2001 | IoGearEn      | [uint8_t](#uint8_t)   | IO控制挡位使能                         | WR   |
+| 0x2002 | ComGearConfig | [uint8_t](#uint8_t)   | 通信设置挡位                           | WR   |
+| 0x2008 | GrabNum       | [uint32_t](#uint32_t) | 抓取次数（包含正压抓取和负压抓取次数） | R    |
+| 0x200C | GrabNumSum    | [uint32_t](#uint32_t) | 总工作次数                             | R    |
 
 ## 整体通信流程
 
