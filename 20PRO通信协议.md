@@ -689,27 +689,9 @@ typedef struct
 
 在打开串口后，上位机开始使用广播ID对控制器进行读取ID，之后使用控制器ID进行读取相关配置参数，待参数读取结束后，每0.5秒更新一次参数
 
-```flow
-st=>start: 开始
-on1=>operation: 打开串口
-on2=>operation: 读取ID
-on3=>operation: 读取各寄存器数据
-on4=>operation: 更新参数
-e=>end: 结束
-
-st->on1->on2->on4->on3->e
-```
-
+![](https://github.com/guess-name/20PRO-/blob/master/1.png)
 
 
 ### 通信触发控制器执行动作
 
-
-```flow
-st=>start: 开始
-on1=>operation: 修改全局变量中的RunFlag
-on4=>operation: 更新参数
-e=>end: 结束
-
-st->on1->on4->e
-```
+![](https://github.com/guess-name/20PRO-/blob/master/1.png)
