@@ -578,21 +578,21 @@ typedef enum
 //全局变量（通讯可查）
 typedef struct
 {
-    GEARDEF Gear;//挡位
-    INVALDEF NowIn;//输入IO状态
-	SRTENUM RunFlag;//运行状态
+  	SRTENUM RunFlag;//运行状态
 	EER_ENUM EerFlag;//错误报警标志位
+	GEARDEF Gear;//挡位
 	float NowPressure;//当前气压
+	INVALDEF NowIn;//输入IO状态
 } GLOBALSTRUCT;
 ```
 
 | 地址   | 名称        | 数据类型              | 解释           | 读写 |
 | ------ | ----------- | --------------------- | -------------- | ---- |
-| 0x1000 | Gear        | [GEARDEF](#GEARDEF)   | 挡位           | R    |
-| 0x1002 | NowIn       | [INVALDEF](#INVALDEF) | 输入IO状态     | R    |
-| 0x1004 | RunFlag     | [SRTENUM](#SRTENUM)   | 运行状态       | WR   |
-| 0x1008 | EerFlag     | [EER_ENUM](#EER_ENUM) | 错误报警标志位 | R    |
-| 0x100C | NowPressure | [float](#float)       | 当前气压       | R    |
+| 0x1000 | RunFlag| [SRTENUM](#SRTENUM)   |  运行状态 | WR    |
+| 0x1004 | EerFlag| [EER_ENUM](#EER_ENUM)|  错误报警标志位   | R    |
+| 0x1008 | Gear|[GEARDEF](#GEARDEF)    | 挡位       | R   |
+| 0x100C | NowPressure|[float](#float)  |  当前气压 | R    |
+| 0x1010 | NowIn| [INVALDEF](#INVALDEF)      |输入IO状态        | R    |
 
 ---
 
