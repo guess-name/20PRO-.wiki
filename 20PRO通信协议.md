@@ -589,10 +589,10 @@ typedef struct
 | 地址   | 名称        | 数据类型              | 解释           | 读写 |
 | ------ | ----------- | --------------------- | -------------- | ---- |
 | 0x1000 | RunFlag| [SRTENUM](#SRTENUM)   |  运行状态 | WR    |
-| 0x1004 | EerFlag| [EER_ENUM](#EER_ENUM)|  错误报警标志位   | R    |
-| 0x1008 | Gear|[GEARDEF](#GEARDEF)    | 挡位       | R   |
-| 0x100C | NowPressure|[float](#float)  |  当前气压 | R    |
-| 0x1010 | NowIn| [INVALDEF](#INVALDEF)      |输入IO状态        | R    |
+| 0x1001 | EerFlag| [EER_ENUM](#EER_ENUM)|  错误报警标志位   | R    |
+| 0x1002 | Gear|[GEARDEF](#GEARDEF)    | 挡位       | R   |
+| 0x1004 | NowPressure|[float](#float)  |  当前气压 | R    |
+| 0x1008 | NowIn| [INVALDEF](#INVALDEF)      |输入IO状态        | R    |
 
 ---
 
